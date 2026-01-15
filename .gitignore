@@ -1,0 +1,6 @@
+# Extensiones y carpetas de Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
